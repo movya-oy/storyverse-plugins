@@ -1,0 +1,12 @@
+{
+  "name": "storyverse",
+  "version": "0.1.0",
+  "description": "Connect to Storyverse dev and work with virtual worlds and content using your existing permissions.",
+  "author": {
+    "name": "Movya Oy",
+    "url": "https://dev.storyverse.fi"
+  },
+  "homepage": "https://dev.storyverse.fi",
+  "repository": "https://github.com/movya-oy/storyverse-plugins",
+  "displayName": "Storyverse (Dev)"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "storyverse",
+  "description": "Storyverse dev connections for AI assistants",
+  "owner": {
+    "name": "Movya Oy",
+    "url": "https://dev.storyverse.fi"
+  },
+  "plugins": [
+    {
+      "name": "storyverse",
+      "description": "Connect to Storyverse dev and work with virtual worlds and content using your existing permissions.",
+      "source": "./plugins/storyverse"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "storyverse-dev": {
+      "type": "http",
+      "url": "https://api.dev.storyverse.fi/mcp"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "storyverse",
+  "interface": {
+    "displayName": "Storyverse (Dev)"
+  },
+  "plugins": [
+    {
+      "name": "storyverse",
+      "source": {
+        "source": "local",
+        "path": "./codex/storyverse"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

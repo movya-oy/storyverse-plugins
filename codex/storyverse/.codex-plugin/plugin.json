@@ -1,0 +1,24 @@
+{
+  "name": "storyverse",
+  "version": "0.1.0",
+  "description": "Connect to Storyverse dev and work with virtual worlds and content using your existing permissions.",
+  "author": {
+    "name": "Movya Oy",
+    "url": "https://dev.storyverse.fi"
+  },
+  "homepage": "https://dev.storyverse.fi",
+  "repository": "https://github.com/movya-oy/storyverse-plugins",
+  "displayName": "Storyverse (Dev)",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Storyverse (Dev)",
+    "shortDescription": "Create virtual worlds and content in Storyverse dev.",
+    "developerName": "Movya Oy",
+    "category": "Productivity",
+    "websiteURL": "https://dev.storyverse.fi",
+    "defaultPrompt": [
+      "List the organizations and Storyverse guides available to me. Do not change anything."
+    ]
+  }
+}
